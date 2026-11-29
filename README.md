@@ -4,10 +4,6 @@
 
 An interactive 3D helicopter that runs in the browser, with labelled parts. It has a red and white livery, a four-blade main rotor, a tail rotor, landing skids and a glazed cockpit. The built-in model is made in code from basic shapes using three.js.
 
-## Live demo
-
-Add your GitHub Pages link here, for example `https://YOUR-USERNAME.github.io/helicopter-3d/`.
-
 ## Features
 
 - Drag to orbit, and use the Zoom in and Zoom out buttons.
